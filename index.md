@@ -1,5 +1,5 @@
 ---
-title: osmanhaktan.bas@bahcesehir.edu.tr
+title: Osman Haktan BAS
 ---
 
 # Hi, I'm Osman Haktan BAS 👋
@@ -51,4 +51,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-My favorite lab was the Linked List one, it was the hardest but the most educational one. It really taught me thinking in a different way, which made me understand a bit more of what coding really is.*
+My favorite lab was the Linked List one, it was the hardest but the most educational one. It really taught me thinking in a different way, which made me understand a bit more of what coding really is.
